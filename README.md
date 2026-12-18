@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hey, I'm Carol 👋
 
-<!--
-**CrankyZucchini/CrankyZucchini** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build small, slightly useless ideas for fun.
 
-Here are some ideas to get you started:
+**Home page:** https://crankyzucchini.github.io
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+- [Volt Drain Demo](https://crankyzucchini.github.io/volt-drain-demo/)
+- [Price Action Lab](https://crankyzucchini.github.io/price-action-lab/)
+- [Gemetic](https://crankyzucchini.github.io/gemetic/)
+- [Gemetic App](https://crankyzucchini.github.io/gemetic-app/)
+- [DancingNeuron](https://crankyzucchini.github.io/dancingneuron/)
