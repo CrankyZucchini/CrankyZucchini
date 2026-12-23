@@ -1,4 +1,4 @@
-# Hey, I'm Caz 👋
+# Hey, I'm Caz 🌵
 
 I build small, slightly useless ideas for fun.
 
