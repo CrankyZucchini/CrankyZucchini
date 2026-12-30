@@ -1,14 +1,10 @@
-# Hey, I'm Caz 🌵
+# Hey, I’m Caz.
 
-I build small, slightly useless ideas for fun.
+I build things out of curiosity. Sometimes they’re useful. Sometimes they’re gemstones with a family tree.
 
-**Home page:** https://crankyzucchini.github.io
+Lately, I’ve been working on:
 
-## Projects
+- **[Paradox Moth](https://paradoxmoth.github.io/)** — One debate a day, argued with lines from literature and film.
+- **[Gemetic](https://crankyzucchini.github.io/gemetic-app/)** — An experiment in breeding digital gemstones.
 
-- [Volt Drain Demo](https://crankyzucchini.github.io/volt-drain-demo/)
-- [Price Action Lab](https://crankyzucchini.github.io/price-action-lab/)
-- [Gemetic Lab](https://crankyzucchini.github.io/gemetic/)
-- [Gemetic](https://crankyzucchini.github.io/gemetic-app/)
-- [DancingNeuron](https://crankyzucchini.github.io/dancingneuron/)
-- [Paradox Moth](https://paradoxmoth.github.io)
+And a handful of [slightly useless ideas ↗](https://crankyzucchini.github.io/)
