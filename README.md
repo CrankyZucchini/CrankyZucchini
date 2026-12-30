@@ -6,5 +6,6 @@ Lately, I’ve been working on:
 
 - **[Paradox Moth](https://paradoxmoth.github.io/)** — One debate a day, argued with lines from literature and film.
 - **[Gemetic](https://crankyzucchini.github.io/gemetic-app/)** — An experiment in breeding digital gemstones.
+- **[GuineaDay](https://github.com/CrankyZucchini/GuineaDay-IOS)** — A little iOS app for the very important business of being a guinea pig parent.
 
 And a handful of [slightly useless ideas ↗](https://crankyzucchini.github.io/)
